@@ -1,8 +1,8 @@
 {
-  "notes": "اسحب بطاقة اليوم لأعلى أو لأسفل للتنقل بين الأذكار. لكل ذكر عدّاده وسجلّه المستقل.",
-  "version": 5,
   "apkVersion": 11,
-  "versionName": "2.0",
+  "version": 6,
+  "apkUrl": "https://ahmedalidesign.github.io/zikr-app/zikr.apk",
+  "notes": "تضيء نقطة مع كل ذكر، وتظهر نجوم ذهبية عند إتمام مئة وألف وخمسة آلاف ذكر. وفي السجل يظهر كل ذكر وعدده تحت تاريخ اليوم.",
   "sha256": "cafc395279ed4e8a197a80f0f85c60a805dbabbd0fb17b497ef7f9430661f8dc",
-  "apkUrl": "https://ahmedalidesign.github.io/zikr-app/zikr.apk"
+  "versionName": "2.0"
 }
