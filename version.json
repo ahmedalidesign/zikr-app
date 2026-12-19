@@ -1,8 +1,8 @@
 {
+  "apkUrl": "https://ahmedalidesign.github.io/zikr-app/zikr.apk",
   "versionName": "2.0",
-  "version": 7,
-  "apkVersion": 11,
   "sha256": "cafc395279ed4e8a197a80f0f85c60a805dbabbd0fb17b497ef7f9430661f8dc",
-  "notes": "تضيء نقطة مع كل ضغطة وتبدأ دورة جديدة بعد كل مئة دون تصفير العدّاد. جرس ذهبي ينبهك عند توفر تحديث دون مقاطعة العدّ. رقم إصدار يتغير مع كل تحديث. الشعار يمينًا وجرس التحديثات أقصى اليسار. رسائل مؤقتة أسفل الشريط العلوي.",
-  "apkUrl": "https://ahmedalidesign.github.io/zikr-app/zikr.apk"
+  "notes": "زر صغير فوق الدائرة للتبديل بين اليوم والإجمالي مع حفظ الاختيار. تتبع الحلقة والهدف الرقم المعروض.",
+  "apkVersion": 11,
+  "version": 8
 }
